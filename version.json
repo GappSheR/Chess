@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "1.5.6",
+  "versionCode": 16,
+  "versionName": "1.5.9",
   "apkUrl": "https://github.com/GappSheR/Chess/raw/main/Chess_GappSheR.apk",
-  "changelog": "Онлайн-лобби вместо Bluetooth при приглашении, роли Игрок/Наблюдатель и чат лобби"
+  "changelog": "Онлайн-матчи с синхронизацией ходов, подбор случайного соперника по Elo (±200), удалены LAN/VPN и Гибрид"
 }
