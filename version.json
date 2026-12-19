@@ -1,6 +1,1 @@
-{
-  "versionCode": 17,
-  "versionName": "1.0",
-  "apkUrl": "https://github.com/GappSheR/Chess/raw/main/Chess_GappSheR.apk",
-  "changelog": "Релиз 1.0: онлайн-матчи, подбор соперника по Elo (±200), автоповорот доски на одном экране"
-}
+{"versionCode":17,"versionName":"1.0","apkUrl":"https://github.com/GappSheR/Chess/raw/main/Chess_GappSheR.apk"}
