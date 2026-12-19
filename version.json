@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "1.5.4",
+  "versionCode": 12,
+  "versionName": "1.5.5",
   "apkUrl": "https://github.com/GappSheR/Chess/raw/main/Chess_GappSheR.apk",
-  "changelog": "Сброс пароля по 6-значному коду на почту, управление лобби и заявки на вход"
+  "changelog": "Управление группами (фото, переименование, участники, удаление), редактирование и удаление сообщений, выбор Google-аккаунта"
 }
