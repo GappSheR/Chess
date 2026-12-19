@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.5.5",
+  "versionCode": 13,
+  "versionName": "1.5.6",
   "apkUrl": "https://github.com/GappSheR/Chess/raw/main/Chess_GappSheR.apk",
-  "changelog": "Управление группами (фото, переименование, участники, удаление), редактирование и удаление сообщений, выбор Google-аккаунта"
+  "changelog": "Онлайн-лобби вместо Bluetooth при приглашении, роли Игрок/Наблюдатель и чат лобби"
 }
